@@ -1,0 +1,9 @@
+build/
+dist/
+archive/
+RECOVERY_UPDATE.md
+.DS_Store
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.dmg
+*.zip

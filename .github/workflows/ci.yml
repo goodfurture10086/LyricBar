@@ -1,0 +1,26 @@
+name: Build & Check
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run unit tests & plist lint
+        run: ./check.sh
+
+      - name: Build & Package Release Zip
+        run: ./package.sh
+
+      - name: Upload Build Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Liuguang-macOS
+          path: dist/*.zip

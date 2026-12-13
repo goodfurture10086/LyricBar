@@ -1,0 +1,42 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		00000000000000000000000A = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		00000000000000000000000B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Playback.swift; sourceTree = "<group>"; };
+		00000000000000000000000C = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		00000000000000000000000D = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kugou.swift; sourceTree = "<group>"; };
+		00000000000000000000000E = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioTap.swift; sourceTree = "<group>"; };
+		00000000000000000000000F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalLyricRenderer.swift; sourceTree = "<group>"; };
+		000000000000000000000010 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanels.swift; sourceTree = "<group>"; };
+		000000000000000000000011 = { isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		000000000000000000000014 = { isa = PBXBuildFile; fileRef = 00000000000000000000000A; };
+		000000000000000000000015 = { isa = PBXBuildFile; fileRef = 00000000000000000000000B; };
+		000000000000000000000016 = { isa = PBXBuildFile; fileRef = 00000000000000000000000C; };
+		000000000000000000000017 = { isa = PBXBuildFile; fileRef = 00000000000000000000000D; };
+		000000000000000000000018 = { isa = PBXBuildFile; fileRef = 00000000000000000000000E; };
+		000000000000000000000019 = { isa = PBXBuildFile; fileRef = 00000000000000000000000F; };
+		00000000000000000000001A = { isa = PBXBuildFile; fileRef = 000000000000000000000010; };
+		00000000000000000000001B = { isa = PBXBuildFile; fileRef = 000000000000000000000011; };
+		000000000000000000000002 = { isa = PBXGroup; children = (000000000000000000000003, 000000000000000000000007, 000000000000000000000004, 000000000000000000000006); sourceTree = "<group>"; };
+		000000000000000000000003 = { isa = PBXGroup; path = Sources; children = (00000000000000000000000A, 00000000000000000000000E, 00000000000000000000000B, 00000000000000000000000F, 00000000000000000000000C, 000000000000000000000010, 00000000000000000000000D); sourceTree = "<group>"; };
+		000000000000000000000007 = { isa = PBXGroup; path = Resources; children = (000000000000000000000011); sourceTree = "<group>"; };
+		000000000000000000000004 = { isa = PBXGroup; name = Products; children = (000000000000000000000005); sourceTree = "<group>"; };
+		000000000000000000000005 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = LyricBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000006 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00000000000000000000001E = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000014, 000000000000000000000018, 000000000000000000000015, 000000000000000000000019, 000000000000000000000016, 00000000000000000000001A, 000000000000000000000017); runOnlyForDeploymentPostprocessing = 0; };
+		00000000000000000000001F = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		000000000000000000000020 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000001B); runOnlyForDeploymentPostprocessing = 0; };
+		000000000000000000000028 = { isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000033; buildPhases = (00000000000000000000001E, 00000000000000000000001F, 000000000000000000000020); buildRules = (); dependencies = (); name = LyricBar; productName = LyricBar; productReference = 000000000000000000000005; productType = "com.apple.product-type.application"; };
+		000000000000000000000001 = { isa = PBXProject; attributes = { LastUpgradeCheck = 1600; }; buildConfigurationList = 000000000000000000000032; compatibilityVersion = "Xcode 14.0"; developmentRegion = zh_CN; hasScannedForEncodings = 0; knownRegions = (en, zh_CN, Base); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000028); };
+		00000000000000000000003C = { isa = PBXBuildConfiguration; name = Debug; buildSettings = { MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; };
+		00000000000000000000003D = { isa = PBXBuildConfiguration; name = Release; buildSettings = { MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; };
+		00000000000000000000003E = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.prototype.LyricBar; INFOPLIST_FILE = Info.plist; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; ENABLE_APP_SANDBOX = NO; OTHER_LDFLAGS = "-lz"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; };
+		00000000000000000000003F = { isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = local.prototype.LyricBar; INFOPLIST_FILE = Info.plist; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; ENABLE_APP_SANDBOX = NO; OTHER_LDFLAGS = "-lz"; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; };
+		000000000000000000000032 = { isa = XCConfigurationList; buildConfigurations = (00000000000000000000003C, 00000000000000000000003D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000033 = { isa = XCConfigurationList; buildConfigurations = (00000000000000000000003E, 00000000000000000000003F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 000000000000000000000001;
+}
