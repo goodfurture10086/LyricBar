@@ -18,6 +18,22 @@
 
 ---
 
+## 效果预览
+
+**菜单栏 120fps Metal GPU 实机逐字动效与换句转场（展示 4 组代表形态，内置共 8 种字体形态 × 8 种换句过渡）：**
+
+<p align="center">
+  <img src="assets/demo-menubar.gif" width="760" alt="菜单栏 Metal GPU 逐字动效演示" />
+</p>
+
+**悬停菜单栏歌词 · macOS 26 原生 Liquid Glass 双岛播放浮卡：**
+
+<p align="center">
+  <img src="assets/demo-hover.gif" width="720" alt="Liquid Glass 双岛悬停播放卡演示" />
+</p>
+
+---
+
 ## 现在做出来的效果
 
 主要是想做到两点：**流畅**、**不土气**（去掉了觉得丑的菜单栏胶囊框，也不在桌面上糊一层挡视线的悬浮窗）：
